@@ -1,75 +1,67 @@
-# 🚌 Project Setra — S315 GT
+# Setra S315 GT-HD — ETS2 Mod
 
-**A real bus. A real reference. A virtual legend.**
-
-An independent, community-driven project dedicated to recreating the iconic Setra S315 GT coach for Euro Truck Simulator 2.
+A custom recreation of the Setra S315 GT-HD for Euro Truck Simulator 2, built from scratch using Blender.
 
 ## About the Project
 
-Project Setra aims to deliver an authentic recreation of the Setra S315 GT, combining detailed 3D modelling, realistic driving physics, authentic sounds and immersive gameplay.
+This project aims to recreate my father's real Setra S315 GT-HD as accurately as possible, using real-life photographs, vehicle blueprints and reference material.
 
-Unlike projects relying exclusively on publicly available references, Project Setra has occasional access to a real S315 GT, allowing the development process to benefit from firsthand vehicle references.
+The goal is to deliver a detailed, realistic and fully functional coach for ETS2 while preserving the distinctive appearance of the original vehicle.
 
-Built with passion in Greece. 🇬🇷
+## Development Progress
 
-## Planned Features
+### Completed
+- Initial vehicle body blockout
+- Basic vehicle proportions
+- Wheel positioning and wheel arches
+- Front windshield geometry
+- Initial headlights and indicators
+- Right-side passenger window geometry
+- Front and middle door separation
+- Corrected middle door and passenger window positioning
+- Initial exterior colours
 
-- Highly detailed exterior model
-- Authentic driver's cockpit
-- Detailed passenger interior
-- Functional dashboard instruments
-- Realistic engine and transmission sounds
-- Animated passenger and luggage doors
-- Realistic suspension and driving physics
-- Customizable liveries
-- Interior and exterior lighting
-- Multiplayer convoy compatibility, where supported
+### Currently in Development
+- Realistic rubber window surrounds
+- Middle passenger door redesign
+- Exterior geometry refinement
+- Left-side passenger windows
+- Accurate recreation of the original paint scheme
 
-## Development Status
-
-**Early development — Pre-alpha**
-
-The project is currently in its research and initial modelling stage. No playable version is available yet.
-
-## Roadmap
-
-- [ ] Research and technical documentation
-- [ ] Reference collection
-- [ ] Initial 3D blockout
-- [ ] Detailed exterior modelling
-- [ ] Materials and textures
-- [ ] Interior modelling
-- [ ] ETS2 vehicle integration
-- [ ] Sound implementation
-- [ ] Physics and animations
-- [ ] In-game testing
-- [ ] First public alpha
-- [ ] Stable release
+### Planned Features
+- Detailed exterior and interior
+- Animated passenger doors
+- Animated luggage compartments
+- Functional dashboard
+- Realistic lighting
+- Custom textures and materials
+- Realistic driving physics
+- ETS2 integration and in-game testing
 
 ## Development Tools
 
 - Blender
-- SCS Blender Tools
-- SCS Conversion Tools
-- FMOD Studio
-- Git and GitHub
-- AI-assisted development tools
+- SCS Blender Tools (planned for integration)
+- GitHub
+- Real-life vehicle photographs and blueprints
 
-## Development Philosophy
+## Special Thanks
 
-- Accuracy over speed.
-- Quality over quantity.
-- Original and properly licensed assets.
-- Transparent development.
-- Community collaboration.
-- Respect for the original vehicle.
+- **My father** — for providing access to the real vehicle, photographs and valuable reference material that make this project possible.
+- **@kostaskoup** — for sharing his opinions, providing feedback on proposed changes and volunteering to test the mod whenever needed. His support and willingness to contribute are greatly appreciated.
+
+## Project Status
+
+**Active development — Early 3D modelling stage**
+
+This project is being developed independently, with accuracy and quality taking priority over release dates.
+
+There is currently no confirmed release date or publicly available playable version.
 
 ## Disclaimer
 
-Project Setra is an unofficial fan-made modification and is not affiliated with, endorsed by, or sponsored by Setra, Daimler Buses or SCS Software.
-
-All respective trademarks belong to their owners.
+This is an unofficial, fan-made modification for Euro Truck Simulator 2. It is not affiliated with or endorsed by Setra, Daimler Buses or SCS Software.
 
 ---
 
-**Project Setra — Bringing a legend back to the road.**
+**Built from scratch. Inspired by a real coach. Driven by passion.**
