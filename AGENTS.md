@@ -7,8 +7,7 @@ S315 GT-HD bus modification for Euro Truck Simulator 2. This repository currentl
 contains development documentation and modelling work; do not describe the mod or any
 feature as implemented unless working assets and tests support that claim.
 
-The project founder is learning Blender. Keep instructions approachable,
-explain unfamiliar steps, and prefer small, reviewable milestones.
+Keep technical instructions clear and reproducible, and prefer small, reviewable milestones.
 
 ## Asset and rights rules
 
@@ -46,6 +45,6 @@ filters, or commit generated archives without project-owner approval.
 
 - Read PROJECT_STATE.md, DECISIONS.md, KNOWN_ISSUES.md and NEXT_STEPS.md before starting work.
 - Inspect the current Blender scene before precision edits; preserve backups outside the repository.
-- Prefer manual modelling for learning, scripts for complex or repetitive work, and readable inspection reports.
+- Prefer manual modelling where practical, scripts for complex or repetitive work, and readable inspection reports.
 - Record completed milestones and outstanding checks at session end. Separate modelling completion from verified game functionality.
 - Keep detailed object registries, private photos and internal reports outside the public repository. Do not publish personal information or unapproved reference material.
