@@ -25,3 +25,8 @@ Thumbs.db
 /references/private/**
 !/references/private/.gitkeep
 !/references/private/.gitignore
+
+# Blender automatic backups
+*.blend1
+*.blend2
+*.blend[0-9]*
