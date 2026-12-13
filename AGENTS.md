@@ -3,8 +3,8 @@
 ## Project scope
 
 Project Setra is an independent, early-stage effort to create an original Setra
-S315 GT bus modification for Euro Truck Simulator 2. This repository currently
-provides project organization and guidance only; do not describe the mod or any
+S315 GT-HD bus modification for Euro Truck Simulator 2. This repository currently
+contains development documentation and modelling work; do not describe the mod or any
 feature as implemented unless working assets and tests support that claim.
 
 The project founder is learning Blender. Keep instructions approachable,
@@ -41,3 +41,11 @@ filters, or commit generated archives without project-owner approval.
 - There are no mod implementation tests yet. Validate changes against their
   stated purpose and document any manual checks needed.
 - Do not push changes or select a license without explicit approval.
+
+## Session handover and modelling workflow
+
+- Read PROJECT_STATE.md, DECISIONS.md, KNOWN_ISSUES.md and NEXT_STEPS.md before starting work.
+- Inspect the current Blender scene before precision edits; preserve backups outside the repository.
+- Prefer manual modelling for learning, scripts for complex or repetitive work, and readable inspection reports.
+- Record completed milestones and outstanding checks at session end. Separate modelling completion from verified game functionality.
+- Keep detailed object registries, private photos and internal reports outside the public repository. Do not publish personal information or unapproved reference material.
