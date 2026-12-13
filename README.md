@@ -10,23 +10,15 @@ The goal is to deliver a detailed, realistic and fully functional coach for ETS2
 
 ## Development Progress
 
-### Completed
-- Initial vehicle body blockout
-- Basic vehicle proportions
-- Wheel positioning and wheel arches
-- Front windshield geometry
-- Initial headlights and indicators
-- Right-side passenger window geometry
-- Front and middle door separation
-- Corrected middle door and passenger window positioning
-- Initial exterior colours
+### Completed modelling milestones
+- Initial body, proportions and wheel arches
+- Right exterior, including passenger and luggage door geometry
+- Front exterior, including glazing, bumper, lighting, branding, mirrors and wipers
 
 ### Currently in Development
-- Realistic rubber window surrounds
-- Middle passenger door redesign
-- Exterior geometry refinement
-- Left-side passenger windows
-- Accurate recreation of the original paint scheme
+- Left exterior modelling
+- Exterior fit, materials and optimization
+- Preparation for an early in-game prototype
 
 ### Planned Features
 - Detailed exterior and interior
@@ -52,7 +44,7 @@ The goal is to deliver a detailed, realistic and fully functional coach for ETS2
 
 ## Project Status
 
-**Active development — Early 3D modelling stage**
+**Active development — Exterior modelling stage**
 
 This project is being developed independently, with accuracy and quality taking priority over release dates.
 
@@ -65,3 +57,7 @@ This is an unofficial, fan-made modification for Euro Truck Simulator 2. It is n
 ---
 
 **Built from scratch. Inspired by a real coach. Driven by passion.**
+
+## Development documentation
+
+See [project state](PROJECT_STATE.md), [decisions](DECISIONS.md), [outstanding work](KNOWN_ISSUES.md), [roadmap](NEXT_STEPS.md) and [asset overview](OBJECT_REGISTRY.md). Milestones are based on development reports; game functionality remains unverified.
